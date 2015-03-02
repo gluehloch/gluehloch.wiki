@@ -16,4 +16,5 @@ The first milestone. This is the TODO list:
 - [x] list syntax required (any unordered or ordered list supported)
 - [x] this is a complete item
 - [ ] this is an incomplete item
-- [ ] Issue #1
+- [ ] Issue #1 
+- [ ] [issues/1](https://github.com/gluehloch/gluehloch/issues/1)
