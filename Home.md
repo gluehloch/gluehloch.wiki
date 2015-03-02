@@ -8,12 +8,12 @@ bower install
 
 Currently under development:
 
-# Release/Milestone 1.0 | 
+# Release 1.0
 
-TODO:
+The first milestone. This is the TODO list:
 
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
 - [x] list syntax required (any unordered or ordered list supported)
 - [x] this is a complete item
 - [ ] this is an incomplete item
-- [ ] gluehloch#1
+- [ ] Issue #1
